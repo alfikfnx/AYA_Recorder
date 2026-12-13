@@ -4,7 +4,7 @@
 
 **[Скачать для Windows x64](https://github.com/alfikfnx/AYA-Recorder/releases/download/v0.3.9/AYA_Recorder_v0.3.9_Windows_x64.exe)** · [Релиз v0.3.9](https://github.com/alfikfnx/AYA-Recorder/releases/tag/v0.3.9) · [Исходники ZIP](https://github.com/alfikfnx/AYA-Recorder/releases/download/v0.3.9/AYA_Recorder_v0.3.9_source.zip)
 
-![Студия AYA Recorder с выбором источника, стереоиндикаторами и четырёхполосным эквалайзером](docs/images/studio.png)
+![Студия AYA Recorder с выбором источника, стереоиндикаторами и четырёхполосным эквалайзером](https://github.com/alfikfnx/AYA_Recorder/blob/main/studio.png)
 
 *Главное окно v0.3.9. Изображение отрисовано кодом интерфейса с демонстрационными показаниями уровней и спектра.*
 
